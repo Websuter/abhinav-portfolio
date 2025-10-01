@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhinav Chopkar - Portfolio</title>
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    body{background:#f4f6f9;color:#333;line-height:1.6;}
+    nav{position:fixed;top:0;left:0;width:100%;background:#111;display:flex;justify-content:center;z-index:1000;box-shadow:0 2px 6px rgba(0,0,0,0.2);}
+    nav a{color:#fff;padding:1rem;text-decoration:none;transition:.3s;font-weight:500;}
+    nav a:hover{color:#1abc9c;}
+    header{
+      position:relative;
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      color:#fff;
+      text-align:center;
+      overflow:hidden;
+    }
+    .background-video-container{
+      position:absolute;
+      top:0;left:0;width:100%;height:100%;overflow:hidden;z-index:-1;
+    }
+    .background-video{
+      width:100%;
+      height:100%;
+      pointer-events:none;
+    }
+    header h1{font-size:3.5rem;letter-spacing:2px;text-transform:uppercase;text-shadow:2px 2px 6px rgba(0,0,0,0.6);}
+    header p{font-size:1.3rem;margin:1rem 0;text-shadow:1px 1px 5px rgba(0,0,0,0.7);}
+    .typed-text{color:#1abc9c;font-weight:600;}
+    .btn{display:inline-block;margin-top:1rem;padding:.7rem 1.5rem;background:#1abc9c;color:#fff;text-decoration:none;border-radius:25px;transition:.3s;}
+    .btn:hover{background:#148f77;}
+    section{max-width:1200px;margin:5rem auto;padding:3rem;background:#fff;border-radius:12px;box-shadow:0 8px 25px rgba(0,0,0,0.1);}
+    h2{text-align:center;color:#1abc9c;margin-bottom:2rem;font-size:2.2rem;}
+    .skills-list{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
+    .skills-list span{background:#1abc9c;color:#fff;padding:10px 18px;border-radius:30px;font-size:.95rem;transition:.3s;}
+    .skills-list span:hover{background:#148f77;transform:scale(1.05);}
+    .timeline{border-left:3px solid #1abc9c;padding-left:20px;margin-top:2rem;}
+    .timeline div{margin-bottom:2rem;}
+    .timeline h3{margin-bottom:.2rem;color:#1abc9c;}
+    .project-card{background:#f9f9f9;padding:1.5rem;margin:1rem 0;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,0.05);transition:.3s;}
+    .project-card:hover{transform:translateY(-5px);box-shadow:0 6px 18px rgba(0,0,0,0.1);}
+    #contact p{text-align:center;margin:.5rem 0;}
+    #contact a{color:#1abc9c;text-decoration:none;}
+    footer{background:#111;color:#fff;text-align:center;padding:1.5rem;margin-top:3rem;}
+    footer a{color:#1abc9c;margin:0 10px;}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header Section with Background Video -->
+  <header>
+    <div class="background-video-container" id="background-container">
+      <iframe class="background-video" id="home" src="https://www.youtube.com/embed/MlnNZV7Jujs?autoplay=1&loop=1&playlist=MlnNZV7Jujs&mute=1&controls=0&showinfo=0&autohide=1&modestbranding=1" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+    </div>
+    <h1>Abhinav Chopkar</h1>
+    <p>I am <span class="typed-text"></span></p>
+    <a href="Abhinav_Chopkar.pdf" class="btn" download><i class="fas fa-download"></i> Download Resume</a>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center;max-width:900px;margin:auto;">Aspiring IT professional passionate about software development and data visualization. Experienced in full-stack development and analytics projects with proven ability to deliver results and contribute to innovative solutions. Constantly learning and adapting to new technologies to stay ahead in the IT field.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <span>HTML</span><span>CSS</span><span>Java</span><span>JavaScript</span><span>PHP</span><span>SQL</span><span>React Native</span><span>Node.js</span><span>MongoDB</span><span>Power BI</span><span>MS Excel</span>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div>
+        <h3>Programmer - Sipna College of IT <small>(2024 – Present)</small></h3>
+        <ul>
+          <li>Developed and optimized full-stack applications using HTML, CSS, Java, PHP, and SQL.</li>
+          <li>Improved performance by 25% with debugging and optimization.</li>
+          <li>Worked with advanced SQL queries and stored procedures on large datasets.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Power BI Intern - Huge Hire InfoTech <small>(2022 – 2023)</small></h3>
+        <ul>
+          <li>Created dashboards and reports with Power BI & Excel to support decisions.</li>
+          <li>Analyzed datasets using SQL for actionable insights.</li>
+          <li>Improved data accessibility across departments.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Database Management of Bank Management System</h3>
+      <p>Designed and implemented an interactive web system with HTML, CSS, JS, and SQL for bank transactions.</p>
+    </div>
+    <div class="project-card">
+      <h3>Android Road Accident Rescue App</h3>
+      <p>Built with React Native, Node.js, MongoDB, and WebSocket to connect accident victims with responders in real time.</p>
+    </div>
+    <div class="project-card">
+      <h3>Annual Sales Report – Vrinda Store 2022</h3>
+      <p>Analyzed sales with Excel & Power BI, helping increase sales by 15% in Q1 2023.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div>
+        <h3>B.E. in Information Technology</h3>
+        <p>Sipna College Of Engineering And Technology | 2019–2023 | 7.5 CGPA</p>
+      </div>
+      <div>
+        <h3>12th Grade</h3>
+        <p>Ram Krishna Junior College, Amravati | 2019</p>
+      </div>
+      <div>
+        <h3>10th Grade</h3>
+        <p>Ram Krishna Krida Vidyalaya, Amravati | 2017</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p><i class="fas fa-envelope"></i> <a href="mailto:abhinavchopkar284@gmail.com">abhinavchopkar284@gmail.com</a></p>
+    <p><i class="fas fa-phone"></i> 7397917767</p>
+    <p><i class="fas fa-map-marker-alt"></i> Amravati, India</p>
+    <div style="text-align:center;margin-top:1rem;">
+      <a href="#" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="#" class="btn"><i class="fab fa-github"></i> GitHub</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Abhinav Chopkar | Designed with ❤ | Built for Professional Impact</p>
+  </footer>
+
+  <!-- Typed JS Effect -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script>
+    var typed = new Typed('.typed-text', {
+      strings: ["a Programmer","a Data Analyst","a Full-Stack Developer","a Problem Solver"],
+      typeSpeed: 60,
+      backSpeed: 40,
+      loop: true
+    });
+  </script>
+</body>
+</html>
